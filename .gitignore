@@ -1,0 +1,13 @@
+/vendor/
+/dist/
+/.phpstan/
+.phpunit.result.cache
+.phpcs-cache
+.DS_Store
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.log

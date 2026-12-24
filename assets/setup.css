@@ -1,0 +1,77 @@
+/* Limit all presentation to the admin handoff section. */
+#wpar-setup {
+	max-width: 860px;
+	margin: 2rem 0;
+	scroll-margin-top: 60px;
+}
+
+#wpar-setup details {
+	margin: 12px 0;
+	padding: 0 20px;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 3px;
+}
+
+#wpar-setup details[open] {
+	padding-bottom: 12px;
+}
+
+#wpar-setup summary {
+	padding: 16px 0;
+	cursor: pointer;
+	font-size: 14px;
+	font-weight: 600;
+	color: #1d2327;
+}
+
+#wpar-setup details[open] summary {
+	border-bottom: 1px solid #dcdcde;
+}
+
+#wpar-setup h3 {
+	margin: 22px 0 8px;
+	font-size: 14px;
+}
+
+#wpar-setup .wpar-snippet {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px 12px;
+	align-items: center;
+	margin: 14px 0;
+}
+
+#wpar-setup .wpar-snippet label {
+	flex: 1 1 200px;
+}
+
+#wpar-setup .wpar-feedback {
+	color: #1d2327;
+}
+
+#wpar-setup button[hidden] {
+	display: none;
+}
+
+#wpar-setup textarea[readonly] {
+	flex: 1 0 100%;
+	max-width: 100%;
+	padding: 9px 10px;
+	color: #1d2327;
+	background: #f6f7f7;
+	line-height: 1.5;
+	resize: vertical;
+	overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+	#wpar-setup details {
+		padding-inline: 12px;
+	}
+
+	#wpar-setup .wpar-feedback:not(:empty) {
+		flex-basis: 100%;
+		order: 3;
+	}
+}

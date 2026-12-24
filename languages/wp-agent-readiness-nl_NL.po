@@ -1,0 +1,641 @@
+# Copyright (C) 2026 Remkus de Vries
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: WP Agent Readiness 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24T12:29:01+00:00\n"
+"PO-Revision-Date: 2026-12-24 12:23+0000\n"
+"Last-Translator: Codex\n"
+"Language-Team: Nederlands\n"
+"Language: nl_NL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: wp-agent-readiness\n"
+
+#. Plugin Name of the plugin
+#: wp-agent-readiness.php
+msgid "WP Agent Readiness"
+msgstr "WP Agent Readiness"
+
+#. Description of the plugin
+#: wp-agent-readiness.php
+msgid "Publish searchable public titles, Markdown and discovery documents without exposing private WordPress services."
+msgstr "Maak openbare titels doorzoekbaar en publiceer Markdown en informatie voor agents zonder interne WordPress-diensten openbaar te maken."
+
+#. Author of the plugin
+#: wp-agent-readiness.php
+msgid "Remkus de Vries"
+msgstr "Remkus de Vries"
+
+#. translators: %s: Site name.
+#: src/ArchiveAgent.php:44
+#, php-format
+msgid "%s public search"
+msgstr "Openbaar zoeken op %s"
+
+#: src/ArchiveAgent.php:61 src/Documents.php:318
+msgid "Search public content"
+msgstr "Openbare inhoud doorzoeken"
+
+#: src/ArchiveAgent.php:62
+msgid "Send a single line of up to 160 characters to find published titles and source links."
+msgstr "Stuur één regel van maximaal 160 tekens om gepubliceerde titels en links naar de bronnen te vinden."
+
+#: src/ArchiveAgent.php:69
+msgid "Find public pages by keyword. Each message starts a new search."
+msgstr "Vind openbare pagina’s op trefwoord. Elk bericht start een nieuwe zoekopdracht."
+
+#: src/ArchiveAgent.php:100
+msgid "Invalid JSON."
+msgstr "Ongeldige JSON."
+
+#: src/ArchiveAgent.php:108
+msgid "Invalid JSON-RPC request."
+msgstr "Ongeldig JSON-RPC-verzoek."
+
+#: src/ArchiveAgent.php:114
+msgid "Use A2A-Version: 1.0."
+msgstr "Gebruik A2A-Version: 1.0."
+
+#: src/ArchiveAgent.php:117
+msgid "Supply parameters as an object."
+msgstr "Geef de parameters door als object."
+
+#: src/ArchiveAgent.php:129
+msgid "Invalid task pagination parameters."
+msgstr "De parameters voor de paginering van de taken zijn ongeldig."
+
+#: src/ArchiveAgent.php:143
+msgid "Supply a task ID."
+msgstr "Geef een taak-ID op."
+
+#: src/ArchiveAgent.php:145 src/ArchiveAgent.php:198
+msgid "Task not found."
+msgstr "Taak niet gevonden."
+
+#: src/ArchiveAgent.php:147
+msgid "No extended agent card is configured."
+msgstr "Er is geen uitgebreide Agent Card ingesteld."
+
+#: src/ArchiveAgent.php:150
+msgid "This endpoint supports synchronous search only."
+msgstr "Dit endpoint ondersteunt alleen synchrone zoekopdrachten."
+
+#: src/ArchiveAgent.php:155 src/ArchiveAgent.php:201
+msgid "Push notifications are unavailable."
+msgstr "Pushmeldingen zijn niet beschikbaar."
+
+#: src/ArchiveAgent.php:157
+msgid "Method not found."
+msgstr "Methode niet gevonden."
+
+#: src/ArchiveAgent.php:183
+msgid "Supply a message object and an optional configuration object."
+msgstr "Geef voor message een object op. Je kunt ook een object voor configuration meegeven."
+
+#: src/ArchiveAgent.php:194
+msgid "Provide a user message with a message ID and plain text parts."
+msgstr "Geef een gebruikersbericht op met een bericht-ID en onderdelen in platte tekst."
+
+#: src/ArchiveAgent.php:206
+msgid "Supply acceptedOutputModes as a list of media types."
+msgstr "Geef acceptedOutputModes op als een lijst met mediatypen."
+
+#: src/ArchiveAgent.php:211
+msgid "Choose text/markdown or text/plain."
+msgstr "Kies text/markdown of text/plain."
+
+#: src/ArchiveAgent.php:221
+msgid "Only plain text search terms are supported."
+msgstr "Alleen zoektermen in platte tekst worden ondersteund."
+
+#: src/ArchiveAgent.php:228
+msgid "Send one line of 1 to 160 characters."
+msgstr "Stuur één regel van 1 tot en met 160 tekens."
+
+#: src/ArchiveAgent.php:234 src/Documents.php:131
+msgid "Search is temporarily unavailable."
+msgstr "De zoekfunctie is tijdelijk niet beschikbaar."
+
+#: src/Documents.php:121
+msgid "Search public titles and return links in Markdown."
+msgstr "Doorzoek openbare titels en geef links terug in Markdown."
+
+#: src/Documents.php:125
+msgid "Public results or a message indicating no matches."
+msgstr "Openbare zoekresultaten of een melding dat er niets is gevonden."
+
+#: src/Documents.php:130
+msgid "The query is missing or invalid."
+msgstr "De zoekopdracht ontbreekt of is ongeldig."
+
+#: src/Documents.php:220
+msgid "Which public pages match my keywords?"
+msgstr "Welke openbare pagina’s passen bij mijn zoektermen?"
+
+#: src/Documents.php:221
+msgid "Where can I find the original publication?"
+msgstr "Waar vind ik de oorspronkelijke publicatie?"
+
+#: src/Documents.php:233
+msgid "Find public titles matching a search term."
+msgstr "Vind openbare titels die overeenkomen met een zoekterm."
+
+#: src/Documents.php:234
+msgid "Return source links for this topic."
+msgstr "Geef links naar bronnen over dit onderwerp."
+
+#. translators: %s: Site name.
+#: src/Documents.php:273
+#, php-format
+msgid "Search %s"
+msgstr "Zoeken op %s"
+
+#: src/Documents.php:282
+msgid "Find published pages by keyword and cite the original source URLs."
+msgstr "Vind gepubliceerde pagina’s op trefwoord en vermeld de oorspronkelijke URL’s als bron."
+
+#. translators: %s: Public search endpoint in Markdown code spans.
+#: src/Documents.php:321
+#, php-format
+msgid "Send a GET request to %s with a single URL-encoded query parameter named `q`."
+msgstr "Stuur een GET-verzoek naar %s met één queryparameter genaamd `q`. Gebruik URL-codering voor de waarde."
+
+#: src/Documents.php:322
+msgid "Use one line of 1 to 160 characters. Start with a title or a few distinctive words."
+msgstr "Gebruik één regel van 1 tot en met 160 tekens. Begin met een titel of een paar kenmerkende woorden."
+
+#: src/Documents.php:324
+msgid "Results contain titles and links in Markdown. Open the source page before citing it and keep its original URL."
+msgstr "De resultaten bevatten titels en links in Markdown. Open de bronpagina voordat je die citeert en gebruik de oorspronkelijke URL."
+
+#: src/Documents.php:325
+msgid "If there are no matches, try fewer words or a different spelling. Avoid sending personal or confidential details in a URL."
+msgstr "Niets gevonden? Probeer minder woorden of een andere spelling. Neem geen persoonsgegevens of vertrouwelijke informatie op in een URL."
+
+#: src/Documents.php:341
+msgid "Anonymous public search"
+msgstr "Anoniem zoeken in openbare inhoud"
+
+#: src/Documents.php:343
+msgid "These search interfaces are read-only. Requests require no account, cookies, access token or API key. Omit credentials."
+msgstr "Via deze zoekfuncties kun je alleen gegevens lezen. Voor een verzoek heb je geen account, cookies, toegangstoken of API-sleutel nodig. Stuur geen inloggegevens mee."
+
+#. translators: %s: Absolute URL of the OpenAPI document.
+#: src/Documents.php:346
+#, php-format
+msgid "See the [search API description](<%s>) for the GET endpoint and query format."
+msgstr "Raadpleeg de [beschrijving van de zoek-API](<%s>) voor het GET-endpoint en de opbouw van de zoekopdracht."
+
+#. translators: %s: Absolute URL of the public agent card.
+#: src/Documents.php:352
+#, php-format
+msgid "For a single search message, use the JSON-RPC endpoint in the [agent card](<%s>)."
+msgstr "Gebruik voor één zoekbericht het JSON-RPC-endpoint uit de [Agent Card](<%s>)."
+
+#: src/Homepage.php:90
+msgid "Search public titles by keyword. Results include up to ten links in Markdown."
+msgstr "Doorzoek openbare titels op trefwoord. Je krijgt maximaal tien links in Markdown."
+
+#: src/Homepage.php:159
+msgid "Visit the website"
+msgstr "Bezoek de website"
+
+#: src/Homepage.php:162
+msgid "Recent publications"
+msgstr "Recente publicaties"
+
+#: src/Homepage.php:165
+msgid "Search"
+msgstr "Zoeken"
+
+#: src/Homepage.php:167
+msgid "Search documentation"
+msgstr "Documentatie van de zoekfunctie"
+
+#: src/Router.php:58
+msgid "Use q with one line of 1 to 160 characters."
+msgstr "Geef voor q één regel van 1 tot en met 160 tekens op."
+
+#: src/Router.php:86
+msgid "Send application/json."
+msgstr "Gebruik application/json voor het verzoek."
+
+#: src/Router.php:93
+msgid "Could not read the message."
+msgstr "Het bericht kon niet worden gelezen."
+
+#: src/Router.php:96
+msgid "Messages may contain up to 8192 bytes."
+msgstr "Een bericht mag maximaal 8192 bytes groot zijn."
+
+#: src/Router.php:117
+msgid "Method not allowed."
+msgstr "Methode niet toegestaan."
+
+#: src/Router.php:128
+msgid "Public discovery is temporarily unavailable."
+msgstr "De openbare informatie voor agents is tijdelijk niet beschikbaar."
+
+#: src/Search.php:93
+msgid "Enter a single line of 1 to 160 characters."
+msgstr "Voer één regel van 1 tot en met 160 tekens in."
+
+#: src/Search.php:102
+msgid "Public search is unavailable."
+msgstr "De openbare zoekfunctie is niet beschikbaar."
+
+#: src/Search.php:117
+msgid "No public titles matched. Try a shorter phrase."
+msgstr "Geen openbare titels gevonden. Probeer een kortere zoekopdracht."
+
+#: src/Settings.php:93 src/Settings.php:94 src/Settings.php:219
+msgid "Agent Readiness"
+msgstr "Agent Readiness"
+
+#: src/Settings.php:220
+msgid "Choose which published titles and links people and software can find through the public search tools on this site."
+msgstr "Kies welke gepubliceerde titels en links mensen en software via de openbare zoekfuncties van deze site kunnen vinden."
+
+#: src/Settings.php:221 src/Setup.php:249
+msgid "Finish setup outside WordPress"
+msgstr "Rond de instellingen buiten WordPress af"
+
+#: src/Settings.php:224
+msgid "Site code overrides some preferences. The form shows saved values. The links above reflect the effective settings."
+msgstr "Code op de site overschrijft enkele voorkeuren. Het formulier toont je opgeslagen instellingen. De links hierboven laten zien welke instellingen actief zijn."
+
+#: src/Settings.php:228
+msgid "Public content"
+msgstr "Openbare inhoud"
+
+#: src/Settings.php:234
+msgid "Public discovery"
+msgstr "Vindbaarheid voor agents"
+
+#: src/Settings.php:235
+msgid "Publish search and discovery documents"
+msgstr "Publiceer de zoekfunctie en de documenten waarmee agents deze kunnen vinden"
+
+#: src/Settings.php:236
+msgid "Turn this off to pause all output from this plugin while keeping your settings."
+msgstr "Schakel dit uit om tijdelijk niets via deze plugin te publiceren. Je instellingen blijven bewaard."
+
+#: src/Settings.php:240 src/Settings.php:243
+msgid "Searchable content"
+msgstr "Doorzoekbare inhoud"
+
+#: src/Settings.php:251
+msgid "Leave all types unchecked for an empty search. Check any membership, editorial or privacy restrictions before adding a type."
+msgstr "Als je geen berichttypen aanvinkt, blijft de lijst met zoekresultaten leeg. Controleer voordat je een berichttype toevoegt of er beperkingen gelden vanwege lidmaatschap, redactiebeleid of privacy."
+
+#: src/Settings.php:256
+msgid "Introduction"
+msgstr "Introductie"
+
+#: src/Settings.php:259
+msgid "Optional plain text for the public site description. Leave empty to use the site description."
+msgstr "Voer eventueel een openbare beschrijving in als platte tekst. Laat dit veld leeg om de beschrijving van de site te gebruiken."
+
+#: src/Settings.php:263
+msgid "Search and discovery tools"
+msgstr "Zoeken en vindbaarheid"
+
+#: src/Settings.php:266
+msgid "Markdown"
+msgstr "Markdown"
+
+#: src/Settings.php:266
+msgid "Offer the homepage in Markdown"
+msgstr "Bied de homepage aan in Markdown"
+
+#: src/Settings.php:266
+msgid "Check that your page cache and CDN serve the requested format on repeat visits."
+msgstr "Controleer of je paginacache en CDN ook bij herhaalde bezoeken het gevraagde formaat leveren."
+
+#: src/Settings.php:267
+msgid "Browser search"
+msgstr "Zoeken in de browser"
+
+#: src/Settings.php:267
+msgid "Register a read-only search tool in browsers that support WebMCP"
+msgstr "Registreer in browsers die WebMCP ondersteunen een zoekfunctie met alleen leestoegang"
+
+#: src/Settings.php:268
+msgid "Agent-to-agent search"
+msgstr "Zoeken via A2A"
+
+#: src/Settings.php:268
+msgid "Accept public A2A search messages and publish the agent card"
+msgstr "Accepteer openbare zoekopdrachten via A2A en publiceer de Agent Card"
+
+#: src/Settings.php:268
+msgid "This exposes the same public search through a separate POST endpoint."
+msgstr "Hiermee wordt dezelfde openbare zoekfunctie ook via een apart POST-endpoint beschikbaar."
+
+#: src/Settings.php:269
+msgid "Agent Skills"
+msgstr "Agent Skills"
+
+#: src/Settings.php:269
+msgid "Publish a guide and index for the public search tool"
+msgstr "Publiceer een handleiding en een index voor de openbare zoekfunctie"
+
+#: src/Settings.php:272
+msgid "Domain and hosting"
+msgstr "Domein en hosting"
+
+#: src/Settings.php:274
+msgid "This site uses a subdirectory. The access guide, Personal Agent Protocol and Content Signals are inactive until the site has its own domain root."
+msgstr "Deze site staat in een submap. De toegangsinstructies, Personal Agent Protocol en Content Signals blijven uitgeschakeld totdat de site op het hoofdniveau van een eigen domein staat."
+
+#: src/Settings.php:278
+msgid "Access guide"
+msgstr "Toegangsinstructies"
+
+#: src/Settings.php:278
+msgid "Explain anonymous access at /auth.md"
+msgstr "Leg op /auth.md uit hoe anonieme toegang werkt"
+
+#: src/Settings.php:278
+msgid "This guide does not register agents or issue credentials."
+msgstr "Via deze instructies kunnen agents zich niet registreren of inloggegevens krijgen."
+
+#: src/Settings.php:279
+msgid "Personal Agent Protocol"
+msgstr "Personal Agent Protocol"
+
+#: src/Settings.php:279
+msgid "Describe public website access at /.well-known/poppy.json"
+msgstr "Beschrijf op /.well-known/poppy.json hoe de website openbaar toegankelijk is"
+
+#: src/Settings.php:279
+msgid "Enable only if this domain has no conflicting sign-in or discovery configuration."
+msgstr "Schakel dit alleen in als er op dit domein geen conflicterende instellingen zijn voor inloggen of vindbaarheid."
+
+#: src/Settings.php:280
+msgid "Hosting compatibility"
+msgstr "Compatibiliteit met hosting"
+
+#: src/Settings.php:280
+msgid "Accept prefixed discovery paths for an upstream rewrite"
+msgstr "Accepteer paden met een voorvoegsel voor URL’s die vóór WordPress worden herschreven"
+
+#: src/Settings.php:280
+msgid "For hosts that reserve /.well-known/. Configure your edge rewrite separately."
+msgstr "Voor hostingproviders die /.well-known/ reserveren. Stel de bijbehorende herschrijfregel apart in op je CDN of reverse proxy."
+
+#: src/Settings.php:281
+msgid "Content Signals"
+msgstr "Content Signals"
+
+#: src/Settings.php:281
+msgid "Declare search and AI input allowed and AI training disallowed"
+msgstr "Geef aan dat je inhoud mag worden gebruikt voor zoekopdrachten en als invoer voor AI en dat AI-training verboden is"
+
+#: src/Settings.php:281
+msgid "This changes the policy in virtual robots.txt. A physical file or CDN-managed policy needs separate configuration."
+msgstr "Dit wijzigt het beleid in het virtuele robots.txt-bestand. Heb je een fysiek bestand of beheert je CDN het beleid? Pas dat dan apart aan."
+
+#: src/Settings.php:284
+msgid "After saving, refresh affected caches and verify the public pages as a signed-out visitor."
+msgstr "Vernieuw na het opslaan de betrokken caches. Controleer de openbare pagina’s terwijl je bent uitgelogd."
+
+#: src/Settings.php:301
+msgid "A legacy discovery plugin is active. Review installed and must-use plugins before switching providers."
+msgstr "Er is al een oudere plugin actief die de site vindbaar maakt voor agents. Controleer de geïnstalleerde plugins en must-use plugins voordat je overstapt."
+
+#: src/Settings.php:303
+msgid "Public discovery is paused for this site."
+msgstr "Deze site publiceert tijdelijk geen informatie voor agents."
+
+#: src/Settings.php:305
+msgid "Public output is paused. Check the HTTPS site address, the search engine visibility setting under Settings → Reading and any custom publishing restrictions."
+msgstr "De plugin publiceert tijdelijk geen informatie. Controleer of het siteadres HTTPS gebruikt. Controleer ook de zichtbaarheid voor zoekmachines onder Instellingen → Lezen en eventuele aanvullende publicatiebeperkingen."
+
+#: src/Settings.php:316
+msgid "Discovery catalog"
+msgstr "Catalogus voor agents"
+
+#: src/Settings.php:317
+msgid "API catalog"
+msgstr "API-catalogus"
+
+#: src/Settings.php:320
+msgid "Markdown homepage"
+msgstr "Homepage in Markdown"
+
+#: src/Settings.php:323
+msgid "Agent card"
+msgstr "Agent Card"
+
+#: src/Settings.php:328
+msgid "Check public documents"
+msgstr "Openbare documenten controleren"
+
+#: src/Setup.php:52
+msgid "Copy"
+msgstr "Kopiëren"
+
+#: src/Setup.php:73
+msgid "1. Check robots.txt and the sitemap"
+msgstr "1. Controleer robots.txt en de sitemap"
+
+#: src/Setup.php:74
+msgid "Open the public robots.txt"
+msgstr "Open het openbare robots.txt-bestand"
+
+#: src/Setup.php:75
+msgid "Test the suggested sitemap"
+msgstr "Test de voorgestelde sitemap"
+
+#: src/Setup.php:76
+msgid "Check the response visitors get. A physical file, an SEO plugin or Cloudflare managed robots.txt may control it. Preserve existing crawl restrictions and review any rules blocking the public search, catalog or Markdown paths."
+msgstr "Controleer wat bezoekers te zien krijgen. De inhoud van robots.txt kan afkomstig zijn uit een fysiek bestand, van een SEO-plugin of van Cloudflare. Behoud de bestaande crawlbeperkingen. Controleer of er regels zijn die de paden voor de openbare zoekfunctie, de catalogus of Markdown blokkeren."
+
+#: src/Setup.php:77
+msgid "If you approve search and AI input but decline training, use Content Signals above for a WordPress-generated file. For a physical or managed file, put the following line under the existing User-agent: * group. Use one policy source. Resolve conflicting Content-Signal or Content-Usage lines first."
+msgstr "Sta je zoeken en gebruik als invoer voor AI toe, maar geen AI-training? Als WordPress je robots.txt aanmaakt, gebruik dan hierboven de optie Content Signals. Voeg bij een fysiek of extern beheerd bestand de volgende regel toe aan de bestaande groep User-agent: *. Beheer het beleid op één plek. Los eerst conflicten tussen regels met Content-Signal of Content-Usage op."
+
+#: src/Setup.php:78
+msgid "Optional policy line"
+msgstr "Optionele beleidsregel"
+
+#: src/Setup.php:79
+msgid "Use the actual XML sitemap URL. Add a sitemap line only if missing. The suggestion below is based on the installed software and must return public sitemap XML before use."
+msgstr "Gebruik de werkelijke URL van je XML-sitemap. Voeg alleen een regel voor de sitemap toe als die nog ontbreekt. De suggestie hieronder is gebaseerd op de geïnstalleerde software. Controleer voor gebruik of de URL een openbaar toegankelijke sitemap in XML oplevert."
+
+#: src/Setup.php:80
+msgid "Suggested sitemap line"
+msgstr "Voorgestelde regel voor de sitemap"
+
+#: src/Setup.php:142
+msgid "2. Check Cloudflare routing, caching and headers"
+msgstr "2. Controleer de routering, caching en headers in Cloudflare"
+
+#: src/Setup.php:143
+msgid "Use these examples only on a proxied hostname. Test first and add only the rules needed. Save WordPress settings before copying. Keep existing security controls and leave unrelated paths, including ACME challenges, alone."
+msgstr "Gebruik deze voorbeelden alleen voor een hostnaam waarvan het verkeer via de proxy van Cloudflare loopt. Sla de WordPress-instellingen op voordat je de voorbeelden kopieert. Test eerst welke regels nodig zijn en voeg alleen die toe. Laat de bestaande beveiliging en alle overige paden, waaronder die voor ACME-challenges, intact."
+
+#: src/Setup.php:144
+msgid "If the host intercepts .well-known requests"
+msgstr "Als de hostingprovider verzoeken voor .well-known onderschept"
+
+#: src/Setup.php:145
+msgid "Enable Hosting compatibility above and save. Test the prefixed API catalog first. In Cloudflare Rules, create a URL Rewrite Rule with a dynamic path and preserve the original query string. Keep the public URLs unchanged."
+msgstr "Schakel hierboven ‘Compatibiliteit met hosting’ in en sla de instellingen op. Test eerst de API-catalogus via het pad met voorvoegsel. Maak in Cloudflare Rules een URL Rewrite Rule met een dynamisch pad en behoud de oorspronkelijke querystring. Laat de openbare URL’s ongewijzigd."
+
+#: src/Setup.php:148
+msgid "Test the prefixed API catalog"
+msgstr "Test de API-catalogus via het pad met voorvoegsel"
+
+#: src/Setup.php:150
+msgid "Hosting compatibility is off. Leave this rewrite disabled until the prefixed path works."
+msgstr "‘Compatibiliteit met hosting’ staat uit. Laat deze herschrijfregel uitgeschakeld totdat het pad met voorvoegsel werkt."
+
+#: src/Setup.php:152
+msgid "Discovery rewrite · matching expression"
+msgstr "Herschrijfregel voor vindbaarheid · filterexpressie"
+
+#: src/Setup.php:153
+msgid "Discovery rewrite · dynamic path"
+msgstr "Herschrijfregel voor vindbaarheid · dynamisch pad"
+
+#: src/Setup.php:156
+msgid "If a warm cache serves HTML for a Markdown request"
+msgstr "Als de cache na het eerste bezoek HTML teruggeeft bij een verzoek om Markdown"
+
+#: src/Setup.php:157
+msgid "Use a separate URL Rewrite Rule for explicit Markdown requests. Choose a static path and preserve the query string. This rule leaves mixed quality preferences to WordPress."
+msgstr "Maak een aparte URL Rewrite Rule voor verzoeken die expliciet om Markdown vragen. Kies een statisch pad en behoud de querystring. Bij verzoeken met verschillende q-waarden bepaalt WordPress welk formaat het teruggeeft."
+
+#: src/Setup.php:160
+msgid "Markdown rewrite · matching expression"
+msgstr "Herschrijfregel voor Markdown · filterexpressie"
+
+#: src/Setup.php:161
+msgid "Markdown rewrite · static path"
+msgstr "Herschrijfregel voor Markdown · statisch pad"
+
+#: src/Setup.php:164
+msgid "If a cache rule overrides origin cache headers"
+msgstr "Als een cacheregel de cacheheaders van de oorspronkelijke server overschrijft"
+
+#: src/Setup.php:165
+msgid "Create a Cache Rule with Bypass cache for these requests. Make sure a broader rule cannot override it. Check the hosting page cache separately."
+msgstr "Maak voor deze verzoeken een Cache Rule met de optie Bypass cache. Zorg dat een algemenere regel deze niet kan overschrijven. Controleer ook de paginacache van je hostingprovider."
+
+#: src/Setup.php:166
+msgid "Bypass cache · matching expression"
+msgstr "Bypass cache · filterexpressie"
+
+#: src/Setup.php:167
+msgid "If the homepage loses its discovery headers"
+msgstr "Als de headers voor vindbaarheid op de homepage ontbreken"
+
+#: src/Setup.php:168
+msgid "WordPress sends these headers already. Only add missing values through a Response Header Transform Rule. Use Add static to preserve unrelated links and Vary values. Avoid duplicates."
+msgstr "WordPress stuurt deze headers al mee. Voeg met een Response Header Transform Rule alleen de ontbrekende waarden toe. Kies Add static om andere links en bestaande waarden van de Vary-header te behouden. Voorkom dubbele waarden."
+
+#: src/Setup.php:170
+msgid "Response headers · matching expression"
+msgstr "Antwoordheaders · filterexpressie"
+
+#: src/Setup.php:171
+msgid "Link header value"
+msgstr "Waarde van de Link-header"
+
+#: src/Setup.php:173
+msgid "Vary header value"
+msgstr "Waarde van de Vary-header"
+
+#: src/Setup.php:192
+msgid "3. Publish DNS-AID at the authoritative DNS provider"
+msgstr "3. Publiceer DNS-AID bij de provider die de autoritatieve DNS-zone beheert"
+
+#: src/Setup.php:193
+msgid "Optional. Verify the AI catalog and HTTPS with HTTP/2 on port 443 first. Check for an existing index before making changes. In Cloudflare DNS → Records, use DNS-only records with a 300-second TTL where supported."
+msgstr "Deze stap is optioneel. Controleer eerst de AI-catalogus en test of HTTPS met HTTP/2 op poort 443 werkt. Kijk voordat je iets wijzigt of er al een index bestaat. Kies in Cloudflare onder DNS → Records voor DNS-only en stel waar mogelijk een TTL van 300 seconden in."
+
+#: src/Setup.php:194
+msgid "Use the same owner name for both records. If the editor appends the zone, enter only the relative name. For an apex site that is _index._agents. Keep any subdomain labels for a site such as www."
+msgstr "Gebruik voor beide records dezelfde naam. Voegt de DNS-editor de zonenaam automatisch toe? Vul dan alleen de relatieve naam in. Voor een site op het hoofddomein is dat _index._agents. Staat de site op een subdomein zoals www, neem dat dan ook op in de naam."
+
+#: src/Setup.php:195
+msgid "Check DNSSEC separately. For a signed zone, compare the DS record at the registrar with the current DNS provider’s values. Never reuse a DS record from another zone."
+msgstr "Controleer DNSSEC apart. Vergelijk bij een ondertekende zone het DS-record bij de registrar met de actuele waarden van je DNS-provider. Neem nooit een DS-record van een andere zone over."
+
+#: src/Setup.php:197
+msgid "Full record name for SVCB and TXT"
+msgstr "Volledige recordnaam voor SVCB en TXT"
+
+#: src/Setup.php:198
+msgid "SVCB · priority"
+msgstr "SVCB · prioriteit"
+
+#: src/Setup.php:199
+msgid "SVCB · target"
+msgstr "SVCB · doel"
+
+#: src/Setup.php:200
+msgid "SVCB · parameters"
+msgstr "SVCB · parameters"
+
+#: src/Setup.php:201
+msgid "TXT · content as two strings in one record"
+msgstr "TXT · inhoud als twee tekenreeksen in één record"
+
+#: src/Setup.php:202
+msgid "Alternative zone-file format for both records"
+msgstr "Alternatieve notatie voor beide records in een zonebestand"
+
+#: src/Setup.php:226
+msgid "4. Verify the public responses"
+msgstr "4. Controleer wat de openbare site teruggeeft"
+
+#: src/Setup.php:227
+msgid "Purge changed paths, then run these commands twice in a terminal. Look for valid JSON, a Markdown search response, the expected homepage Content-Type on every request and the DNS values you published. Replace test with a public title and also check a restricted title."
+msgstr "Leeg de cache voor de gewijzigde paden en voer deze opdrachten daarna twee keer uit in een terminal. Controleer of je geldige JSON ontvangt en of de zoekfunctie resultaten in Markdown teruggeeft. Kijk bij elk verzoek aan de homepage of de waarde van Content-Type klopt. Vergelijk ook de DNS-waarden met wat je hebt gepubliceerd. Vervang ‘test’ door een openbare titel en probeer ook een titel met beperkte toegang."
+
+#: src/Setup.php:228
+msgid "Read-only terminal checks"
+msgstr "Terminalopdrachten die alleen gegevens uitlezen"
+
+#: src/Setup.php:229
+msgid "Open the external readiness scan for this hostname"
+msgstr "Open de externe scan voor deze hostnaam"
+
+#: src/Setup.php:247
+msgid "Copied"
+msgstr "Gekopieerd"
+
+#: src/Setup.php:248
+msgid "Text selected. Use your keyboard to copy."
+msgstr "De tekst is geselecteerd. Kopieer de tekst met je toetsenbord."
+
+#: src/Setup.php:250
+msgid "WordPress handles public title search, catalogs and your enabled discovery features. These instructions use the saved configuration. This page does not inspect or change your DNS, physical files or Cloudflare account."
+msgstr "WordPress verzorgt de openbare zoekfunctie voor titels, de catalogi en de functies voor vindbaarheid die je hebt ingeschakeld. Deze instructies zijn gebaseerd op je opgeslagen instellingen. Deze pagina leest of wijzigt je DNS-instellingen, fysieke bestanden of Cloudflare-account niet."
+
+#: src/Setup.php:253
+msgid "This site shares a domain with other paths. Coordinate domain-wide robots.txt, DNS and Cloudflare rules with the network owner. Use this site’s subdirectory when testing its discovery URLs."
+msgstr "Deze site gebruikt een submap op een gedeeld domein. Stem robots.txt, DNS en de Cloudflare-regels voor het hele domein af met de netwerkbeheerder. Neem bij het testen van de URL’s voor agents de submap van deze site op in het pad."
+
+#: src/Setup.php:256
+msgid "Examples become available on a public HTTPS domain using port 443 once discovery is active and any legacy provider has been removed."
+msgstr "De voorbeelden verschijnen als je site openbaar bereikbaar is via HTTPS op poort 443, de vindbaarheid voor agents is ingeschakeld en een eventuele oudere oplossing is verwijderd."
+
+#: src/Setup.php:264
+msgid "Checks that need a separate service"
+msgstr "Controles waarvoor je een aparte dienst nodig hebt"
+
+#: src/Setup.php:265
+msgid "OAuth or OpenID Connect discovery requires a real authorization server. OAuth Protected Resource Metadata requires an actual protected API and its authorization server. This plugin exposes anonymous search only. It issues no credentials and publishes neither metadata document."
+msgstr "Voor automatische detectie via OAuth of OpenID Connect heb je een werkende autorisatieserver nodig. OAuth Protected Resource Metadata vereist een beveiligde API en de bijbehorende autorisatieserver. Deze plugin biedt alleen anoniem zoeken aan, verstrekt geen inloggegevens en publiceert geen van beide metadatadocumenten."
+
+#: src/Setup.php:267
+msgid "The optional auth.md guide explains anonymous access. It cannot satisfy a check for agent registration. WebMCP runs in the browser. The plugin never advertises internal MCP servers, payment protocols or a bot signing service. External scans can still show missing or informational checks."
+msgstr "De optionele handleiding auth.md legt uit hoe anonieme toegang werkt. Daarmee voldoe je niet aan een controle op registratie van agents. WebMCP draait in de browser. De plugin maakt nooit interne MCP-servers, betaalprotocollen of een dienst voor het ondertekenen van botverzoeken bekend. Externe scans kunnen nog steeds ontbrekende functies of informatieve meldingen tonen."

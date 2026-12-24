@@ -1,0 +1,39 @@
+name: Prepare draft release
+on:
+  push:
+    tags: ['v*.*.*']
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    uses: ./.github/workflows/ci.yml
+  draft:
+    needs: checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - name: Check that the release tag matches the plugin
+        run: test "$GITHUB_REF_NAME" = "v$(python3 tools/build.py --version)"
+      - name: Build and verify both packages
+        run: |
+          python3 tools/build.py
+          cd dist
+          sha256sum --check SHA256SUMS
+      - name: Create a draft for maintainer review
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" --draft --verify-tag \
+            --title "WP Agent Readiness $GITHUB_REF_NAME" \
+            --notes "Choose the standard ZIP for WordPress upload or the MU ZIP for manual extraction into wp-content/mu-plugins/. Review CHANGELOG.md and docs/deployment.md before upgrading." \
+            dist/*.zip dist/SHA256SUMS

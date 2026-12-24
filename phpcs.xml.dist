@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<ruleset name="WP Agent Readiness">
+    <description>WordPress PHP style, documentation and safety checks for all shipped PHP.</description>
+    <file>wp-agent-readiness.php</file>
+    <file>packaging/mu-loader.php</file>
+    <file>src</file>
+    <arg name="extensions" value="php"/>
+    <arg value="s"/>
+    <config name="minimum_supported_wp_version" value="6.5"/>
+    <rule ref="WordPress-Core">
+        <!-- Namespaced classes use one PascalCase file per class. -->
+        <exclude name="WordPress.Files.FileName"/>
+    </rule>
+    <rule ref="WordPress-Docs"/>
+    <rule ref="WordPress.Security"/>
+    <rule ref="WordPress.WP.I18n">
+        <properties>
+            <property name="text_domain" type="array">
+                <element value="wp-agent-readiness"/>
+            </property>
+        </properties>
+    </rule>
+</ruleset>

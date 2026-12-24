@@ -1,0 +1,35 @@
+{
+    "name": "remkusdevries/wp-agent-readiness",
+    "description": "Publish public WordPress search, Markdown and agent discovery documents.",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "php": ">=8.1"
+    },
+    "require-dev": {
+        "phpstan/phpstan": "^2.1",
+        "szepeviktor/phpstan-wordpress": "^2.0",
+        "wp-coding-standards/wpcs": "^3.2",
+        "dealerdirect/phpcodesniffer-composer-installer": "^1.0"
+    },
+    "config": {
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true
+        },
+        "platform": {
+            "php": "8.1.33"
+        },
+        "sort-packages": true
+    },
+    "scripts": {
+        "analyse": "phpstan analyse --no-progress --memory-limit=768M",
+        "style": "phpcs -q",
+        "test": [
+            "@analyse",
+            "@style",
+            "node --test tests/browser.test.cjs tests/setup.test.cjs",
+            "python3 tools/check.py"
+        ],
+        "build": "python3 tools/build.py"
+    }
+}
